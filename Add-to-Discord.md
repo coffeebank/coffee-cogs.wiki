@@ -13,13 +13,16 @@ It's very easy, takes about 10-20 minutes:
 
 ### Step 3: Add coffee-cogs
 
-Red supports adding plugins ("cogs") to make the bot do more stuff, and **coffee-cogs** is a repository of cogs you can add.
+**Red DiscordBot** supports adding plugins ("cogs") to make the bot do more stuff.
 
-Type these commands in a DM with your bot: (@@ is your prefix, %%%% is the name of the cog)
+**coffee-cogs** is a repository of cogs I've made, that you can add.
 
+Type these commands in a DM with your bot:
+> Replace [p] with your prefix  
+> Replace %%%% with the name of the cog
 ```
-@@repo add coffee-cogs https://github.com/coffeebank/coffee-cogs
-@@cog install coffee-cogs %%%%%%
+[p]repo add coffee-cogs https://github.com/coffeebank/coffee-cogs
+[p]cog install coffee-cogs %%%%%
 ```
 
 You're done!
