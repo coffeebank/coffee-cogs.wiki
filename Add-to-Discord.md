@@ -1,4 +1,4 @@
-This bot isn't public for you to add, but you can run it off a computer for your Discord.
+Hi! This bot isn't public for adding, but you can run it off a computer for your Discord.
 
 It's very easy, takes about 10-20 minutes:
 
