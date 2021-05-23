@@ -18,11 +18,11 @@ It's very easy, takes about 10-20 minutes:
 **coffee-cogs** is a repository of cogs I've made, that you can add.
 
 Type these commands in a DM with your bot:
-> Replace [p] with your prefix  
-> Replace %%%% with the name of the cog
 ```
 [p]repo add coffee-cogs https://github.com/coffeebank/coffee-cogs
 [p]cog install coffee-cogs %%%%%
 ```
+> Replace [p] with your prefix  
+> Replace %%%% with the name of the cog
 
 You're done!
