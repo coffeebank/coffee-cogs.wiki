@@ -5,4 +5,5 @@
 > **`https://&&USERNAME&&`** for username as text (`Clyde`)  
 > **`https://&&USERNAME1234&&`** for username#1234 as text (`Clyde#1234`)  
 
-**Adding https:// in front is required.** Discohook will not export the needed JSON if it says "Invalid URL" (even though the bot will make them valid at runtime), so this is a workaround.
+**Adding https:// in front is required.**
+- Discohook will not export the needed JSON if it says "Invalid URL" (even though the bot will make them valid at runtime), so this is a workaround.
