@@ -1,3 +1,16 @@
+---
+
+<br>
+
+# ⚠️ NOTE: This page is outdated.
+
+# Please visit the new wiki at [https://thymedev.github.io/coffee/start](https://thymedev.github.io/coffee/start)
+
+<br>
+
+---
+
+
 Hi! This bot isn't public for adding, but you can run it off a computer for your Discord.
 
 It's very easy, takes about 10-20 minutes:
