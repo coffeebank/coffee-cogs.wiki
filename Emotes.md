@@ -1,3 +1,16 @@
+---
+
+<br>
+
+# ⚠️ NOTE: This page is outdated.
+
+# Please visit the new wiki at [https://thymedev.github.io/coffee/emotes](https://thymedev.github.io/coffee/emotes)
+
+<br>
+
+---
+
+
 The emotes cog is powerful in its support to search through a public spreadsheet using the Google Sheets API.
 
 ## Prerequisites
