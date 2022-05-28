@@ -4,7 +4,7 @@
 
 # ⚠️ NOTE: This page is outdated.
 
-# Please visit the new wiki at [https://thymedev.github.io/coffee/hellohook](https://thymedev.github.io/coffee/hellohook)
+# Please visit the new wiki at [https://thymedev.github.io/coffee/hellohook/](https://thymedev.github.io/coffee/hellohook/)
 
 <br>
 
