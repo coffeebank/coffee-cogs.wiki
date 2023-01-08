@@ -4,7 +4,7 @@
 
 # ⚠️ NOTE: This page is outdated.
 
-# Please visit the new wiki at [https://thymedev.github.io/coffee/emotes/](https://thymedev.github.io/coffee/emotes/)
+# Please visit the new wiki at [https://coffeebank.github.io/coffee-cogs/emotes/](https://coffeebank.github.io/coffee-cogs/emotes/)
 
 <br>
 
