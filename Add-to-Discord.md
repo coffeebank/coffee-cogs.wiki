@@ -4,7 +4,7 @@
 
 # ⚠️ NOTE: This page is outdated.
 
-# Please visit the new wiki at [https://thymedev.github.io/coffee/start](https://thymedev.github.io/coffee/start)
+# Please visit the new wiki at [https://coffeebank.github.io/coffee-cogs/start](https://coffeebank.github.io/coffee-cogs/start)
 
 <br>
 
